@@ -1,3 +1,3 @@
 # Übersicht
-[Home](Home)
-[Inhalt](Inhalt)
+* [Home](Home)
+* [Inhalt](Inhalt)
